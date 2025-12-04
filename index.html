@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Atherion Temperature Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Atherion Temperature Converter</h1>
+
+    <form id="convForm" class="card" autocomplete="off">
+      <label for="value">Nilai suhu</label>
+      <input id="value" name="value" inputmode="decimal" placeholder="contoh: 100" />
+
+      <label for="unit">Satuan awal</label>
+      <select id="unit" name="unit" aria-label="Satuan awal">
+        <option value="C">C (Celsius)</option>
+        <option value="F">F (Fahrenheit)</option>
+        <option value="K">K (Kelvin)</option>
+      </select>
+
+      <div class="row">
+        <button type="submit" id="convertBtn">Convert</button>
+        <button type="button" id="resetBtn" class="secondary">Reset</button>
+      </div>
+
+      <div id="error" class="error" role="alert" aria-live="polite"></div>
+    </form>
+
+    <section id="result" class="card hidden" aria-live="polite">
+      <h2>Hasil konversi</h2>
+      <dl>
+        <div class="item"><dt>Celsius</dt><dd id="resC">—</dd></div>
+        <div class="item"><dt>Fahrenheit</dt><dd id="resF">—</dd></div>
+        <div class="item"><dt>Kelvin</dt><dd id="resK">—</dd></div>
+      </dl>
+    </section>
+
+    <footer class="muted">
+      Tip: Kamu juga bisa memasukkan angka desimal, mis. <code>36.6</code>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
